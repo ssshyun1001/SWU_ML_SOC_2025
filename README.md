@@ -51,7 +51,7 @@ Hyperparameter tuning performed using Optuna.
 |--------|------------|------------|------------|
 | Linear Regression | 20.800 | 20.855 | 0.976 |
 | Decision Tree | 23.903 | 23.928 | 0.973 |
-| XGBoost | 0.041 | 0.056 | 1.000 |
+| XGBoost | 0.041 | 0.056 | 0.9999 |
 
 XGBoost achieved the lowest error and highest explanatory power.
 
